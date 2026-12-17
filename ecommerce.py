@@ -1,0 +1,13 @@
+import numpy as np
+sale=np.array([10000,12000,15000,13000,12000,12500,18000,10000,14000,17000,12500,11200])
+print("total annual income:",np.sum(sale))
+average=np.mean(sale)
+print("average montly sales:",average)
+max_sale=np.max(sale)
+print("higest sales month value:",max_sale)
+min_sale=np.min(sale)
+print("lowest sales month value:",min_sale)
+months=np.array(["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"])
+print("monnths with sales above average:",months[sale>average])
+print("increase monthly sales by 10:",sale*1.10)
+print("difference between highest and lowest:",max_sale-min_sale)
